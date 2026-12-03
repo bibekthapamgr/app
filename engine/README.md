@@ -30,7 +30,7 @@ the certificates are created by the tests.
 ## Build the Android library
 
 ```sh
-engine/build-aar.sh   # needs Go 1.27.3, a JDK and ANDROID_HOME; installs the pinned NDK if missing
+engine/build-aar.sh   # needs Go 1.27.4, a JDK and ANDROID_HOME; installs the pinned NDK if missing
 ```
 
 Writes `engine/build/pfengine.aar` (armeabi-v7a, arm64-v8a, x86_64) and

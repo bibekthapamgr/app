@@ -20,7 +20,7 @@ task 9 (no promise of unsupported UDP, complete anonymity or guaranteed coverage
 | Default language | English (United States) | The app's only language in V1 (translations: decision D8). |
 | Category | Tools | A proxy client is a tool; not "Communication". |
 | Tags | Those of Play's fixed list closest to proxy, VPN and privacy (Play Console offers the list; "VPN" and "Privacy" are expected there, "Proxy" may not be) | "VPN" because the app uses Android's VPN feature and users search for it; the description says it is not a VPN service. |
-| Contact e-mail | `‹the owner's support address — decision D10›` | Shown publicly on the listing; the privacy policy points to it. Never the owner's personal address unless the owner chooses it. |
+| Contact e-mail | The address in the repository variable `PROXYFLOW_SUPPORT_EMAIL` (the owner's choice, 2026-11-08; the privacy page shows it) | Shown publicly on the listing; the privacy policy points to it. Never the owner's personal address unless the owner chooses it. |
 | Website | `https://bibekthapamgr.github.io/app/` (GitHub Pages, decision D9) | Where the privacy policy is published (`docs/m11/declarations.md` §3). |
 | Privacy policy URL | `https://bibekthapamgr.github.io/app/privacy.html` | The same page as the app's About & privacy → Privacy policy, generated from it. |
 | Price | Free | No in-app purchases, no ads. |

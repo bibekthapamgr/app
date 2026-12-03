@@ -10,10 +10,10 @@ M4 adds the Go engine to the product. This review lists everything that ends up 
 
 | Module | Version (pinned in `engine/go.mod`) | Licence | Used for |
 |---|---|---|---|
-| Go toolchain and standard library | 1.27.3 | BSD-3-Clause | runtime, `crypto/tls` (TLS to the proxy), `crypto/x509` (hostname matching), `net` |
+| Go toolchain and standard library | 1.27.4 (1.27.3 until 2026-12-03: GO-2026-6859) | BSD-3-Clause | runtime, `crypto/tls` (TLS to the proxy), `crypto/x509` (hostname matching), `net` |
 | `gvisor.dev/gvisor` | `v0.0.0-20261029062900-94fcb330700e` (`go` branch) | Apache-2.0 (no NOTICE file) | the netstack: 44 packages under `pkg/tcpip`, `pkg/buffer`, `pkg/sync` and helpers. None of the sandbox (`runsc`) is linked |
-| `golang.org/x/net` | v0.60.0 | BSD-3-Clause + PATENTS grant | `dns/dnsmessage` (fake DNS) |
-| `golang.org/x/sys` | v0.48.0 | BSD-3-Clause + PATENTS grant | `unix`: socketpair (self-test), socket options |
+| `golang.org/x/net` | v0.63.0 (v0.60.0 until 2026-12-03) | BSD-3-Clause + PATENTS grant | `dns/dnsmessage` (fake DNS) |
+| `golang.org/x/sys` | v0.50.0 (v0.48.0 until 2026-12-03) | BSD-3-Clause + PATENTS grant | `unix`: socketpair (self-test), socket options |
 | `golang.org/x/time` | v0.15.0 | BSD-3-Clause + PATENTS grant | indirect (gVisor: `rate`) |
 | `golang.org/x/exp` | `v0.0.0-20250711185948-6ae5c78190dc` | BSD-3-Clause + PATENTS grant | indirect (gVisor) |
 | `github.com/google/btree` | v1.1.2 | Apache-2.0 | indirect (gVisor) |

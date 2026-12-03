@@ -656,7 +656,7 @@
   },
   {
    "name": "Go standard library and runtime",
-   "version": "go1.27.3",
+   "version": "go1.27.4",
    "licence": "BSD-3-Clause-Go"
   },
   {
@@ -671,12 +671,12 @@
   },
   {
    "name": "golang.org/x/net",
-   "version": "v0.60.0",
+   "version": "v0.63.0",
    "licence": "BSD-3-Clause-Go"
   },
   {
    "name": "golang.org/x/sys",
-   "version": "v0.48.0",
+   "version": "v0.50.0",
    "licence": "BSD-3-Clause-Go"
   },
   {

@@ -1,8 +1,8 @@
 {
-  "reviewed_on": "2026-11-08",
-  "reviewed_by": "M11's reviews C, F, G and H (the declarations and the policy against the app), recorded at M12; the lock widened at M12 review A (C-1..C-4)",
+  "reviewed_on": "2026-12-03",
+  "reviewed_by": "Claude (for the owner, D2 and M12-87)",
   "version": "1.0.0 (11)",
-  "note": "The first lock: the behaviour as M11's privacy policy 1.0.0 (11), Data safety and VpnService declarations describe it; nothing collected; the connectivity check to connectivitycheck.gstatic.com through the proxy; profiles, settings and the log on the phone. Widened to the <application> attributes and the backup/network-security XML, the log's allowed keys, sanitizer and export, and the version catalog; the policy's version line is left out",
+  "note": "2026-12-03: declarations.md records the owner's D2 choice (a) \u2014 the VpnService declaration's answers and text unchanged; dependency-review.md follows Go 1.27.4, golang.org/x/net v0.63.0 and golang.org/x/sys v0.50.0 (M12-87) \u2014 no library added, no destination, storage or log content changed. The privacy policy and the Data safety answers stay as they are.",
   "items": {
     "manifest:app": "4ce461865704860327b361b3444738fff7462df9aa277a9d1ee85f856b210473",
     "manifest:core/vpn": "76544e5b8a0f48ba5466d997d0832e45dd3f5c3eeb3acb92a0e8a238b531c32f",
@@ -15,8 +15,8 @@
     "stored:backup-and-network-xml": "497a3893561ebc2eb73978e89e0d71a8d96b4f87de3b0b60bdf01845cff1ed27",
     "says:privacy-strings": "6bcba65047b30ce2ef40cd4c4972bcdec8a04fd09d8a31600917fda9f44e641b",
     "says:privacy-policy-doc": "25ab8d28cad2f16984f915573a55f07aec96b3366601faf5308cd81de0d5e274",
-    "says:play-declarations": "c10bea1eaaf52658970193293e65559287042ee35b0745373abc5ef7abb5acdd",
+    "says:play-declarations": "dcc8a40d8f60356a413ff268f3b98865e51f8d6ddc2870c2b18138b7fccf94f7",
     "libraries:version-catalog": "72c8da87b4f9370c9b83e8e46e94f62352598c077116831c215e11830555038c",
-    "libraries:dependency-review": "40d3667c915a3d5b4b0fcf0e61b7a9dcba66009d46d90204976b063d004ff3c5"
+    "libraries:dependency-review": "0d83b6b64a5017e3825a21200259dc2d8c116d81f98b2cd431c739409e7c3852"
   }
 }

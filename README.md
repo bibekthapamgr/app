@@ -62,7 +62,7 @@ What it promises, and where that ends (the single source for these claims is `do
 | Android Studio | A release that supports the Android Gradle Plugin version in `gradle/libs.versions.toml` |
 | Gradle | Use the wrapper (`./gradlew`); it downloads the pinned Gradle version |
 | Python 3 | For the design-token tools (`design/tools/`) and the checks in `scripts/` |
-| Go | 1.27.3, for `engine/` (tests need nothing else; `engine/build-aar.sh` also needs the Android SDK and installs the pinned NDK) |
+| Go | 1.27.4, for `engine/` (tests need nothing else; `engine/build-aar.sh` also needs the Android SDK and installs the pinned NDK) |
 
 Point the build at your SDK with `ANDROID_HOME` or a `local.properties` file containing `sdk.dir=/path/to/Android/sdk` (Android Studio writes it; it is git-ignored).
 
@@ -133,4 +133,4 @@ sudo -E HEV_TAG=2.19.3 FUZZTIME=30s GO_TEST_REPEAT=20 ./run_spike.sh   # Linux +
 
 ## Licence
 
-To be decided by the product owner (D8). Third-party components and their licences: `docs/m1/08-dependency-review.md` (spike) and `docs/m2/` (app dependencies).
+Apache License 2.0 (`LICENSE`) — the product owner's decision D8, 2026-11-14. Third-party components and their licences: `docs/m1/08-dependency-review.md` (spike) and `docs/m2/` (app dependencies).
