@@ -3,7 +3,7 @@
 # gomobile bind: Java classes in app.proxyflow.engine.go.pfengine and
 # libgojni.so for armeabi-v7a, arm64-v8a and x86_64 (the emulators).
 #
-# Needs Go 1.27.3, a JDK and the Android SDK (ANDROID_HOME); the pinned NDK is
+# Needs Go 1.27.4, a JDK and the Android SDK (ANDROID_HOME); the pinned NDK is
 # installed with sdkmanager when missing. CI runs this in the engine job and
 # hands the AAR to the build and device jobs; developers run it once before
 # building :core:engine. Also writes build/pfengine-facts.txt (sizes, hashes,

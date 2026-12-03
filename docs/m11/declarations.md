@@ -101,7 +101,7 @@ traffic for monetization.
 | Does the app redirect or manipulate traffic from other apps for monetization? | **No.** No ads, no monetization, no injection; traffic goes to the user's proxy unchanged (TLS stays end to end; `about_carry_tls`). | `docs/m8/security-review.md`; the release build's library list. |
 | Documented in the listing | Yes: "ProxyFlow uses Android's VPN feature to receive your apps' traffic on this phone and hand it to your proxy. There is no VPN server …" — `scripts/check_listing_claims.py` requires the sentence. | `docs/m11/store-listing.md` §3. |
 
-**Encryption "from the device to the VPN tunnel endpoint" — decision D2 (ADR-0005, still the owner's).** For
+**Encryption "from the device to the VPN tunnel endpoint" — decision D2 (ADR-0005): the owner chose (a) on 2026-11-14.** For
 ProxyFlow the tunnel endpoint is the user's proxy. A profile with *TLS to proxy* on meets the requirement to the letter:
 the connection to the proxy is TLS 1.2+, the certificate chain and host name verified, no plaintext fallback (ADR-0005,
 `TlsEndToEndTest`). A profile without it sends the proxy protocol in the clear (HTTPS inside it stays encrypted end to
@@ -112,9 +112,9 @@ options are ADR-0005's: (a) submit as is, with the declaration describing the TL
 accept a possible rejection to answer; (b) make the Play build refuse to connect profiles without TLS to the proxy — a
 build flag ADR-0005 named (`requireTlsToProxy`) that is **not implemented** (a follow-up of a few days: the form's
 switch forced on, Connect refused for saved plaintext profiles with a reason, the strings, the tests, the screenshots);
-(c) ask Play's policy support first, with the declaration text above, and choose on the answer. **Recommended: (c)
-before the first upload** — the question goes with the app's creation, costs nothing, and the answer decides whether
-(b) is needed; the checklist does not let the submission proceed with D2 open.
+(c) ask Play's policy support first, with the declaration text above, and choose on the answer. M11 recommended (c);
+**the owner chose (a)** — submit with the declaration as written; if review rejects the app on this sentence, (b) is the
+answer (versionCode +1, the same suites).
 
 ## 6. Prominent disclosure and consent
 

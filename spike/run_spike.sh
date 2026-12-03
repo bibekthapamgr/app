@@ -3,7 +3,7 @@
 #   build engine -> Go unit/hermetic tests (race) + short fuzzing ->
 #   end-to-end namespace tests with packet captures -> evidence summary.
 #
-# Requirements: Linux, root (network namespaces + TUN), Go 1.27.3+,
+# Requirements: Linux, root (network namespaces + TUN), Go 1.27.4+,
 #   apt: iproute2 tcpdump tshark iperf3 squid dante-server stunnel4 dnsutils
 #        iputils-ping curl openssl
 #   pip: pytest cryptography

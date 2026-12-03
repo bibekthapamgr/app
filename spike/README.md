@@ -7,7 +7,7 @@ Prototype that proves the proposed networking approach before any production cod
 ## Layout
 
 ```
-engine/                Go module proxyflow/spike/engine (Go 1.27.3)
+engine/                Go module proxyflow/spike/engine (Go 1.27.4)
   adapters/            SOCKS5, HTTP CONNECT, TLS-to-proxy, error codes, hostname validation (+ tests, fuzz)
   fakedns/             fake-IP pool (198.18.0.0/15) and DNS responder (+ tests, fuzz)
   engine/              netstack wiring, TCP forwarder (dial-before-accept), UDP/ICMP policy, stats/events (+ hermetic tests)
@@ -25,7 +25,7 @@ bin/                   build output (git-ignored)
 
 ## Requirements
 
-Linux with root (network namespaces, TUN, `iptables`), Go 1.27.3+, Python 3.11+ and:
+Linux with root (network namespaces, TUN, `iptables`), Go 1.27.4+, Python 3.11+ and:
 
 ```bash
 sudo apt-get install -y iproute2 iptables tcpdump tshark iperf3 squid dante-server stunnel4 \
